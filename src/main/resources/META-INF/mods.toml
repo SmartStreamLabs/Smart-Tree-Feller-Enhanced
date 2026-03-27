@@ -1,0 +1,13 @@
+modLoader = "javafml"
+loaderVersion = "[43,)"
+license = "All rights reserved"
+logoFile = "logo.png"
+
+[[mods]]
+modId = "smarttreefeller"
+version = "${version}"
+displayName = "Smart Tree Feller"
+authors = "SmartStreamLabs"
+description = '''
+Break trees much faster, and let it grow!
+'''
